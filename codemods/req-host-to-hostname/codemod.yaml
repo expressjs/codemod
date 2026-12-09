@@ -1,0 +1,26 @@
+schema_version: "1.0"
+name: "@expressjs/req-host-to-hostname"
+version: "1.0.0"
+description: Migrates usage of `req.host` to `req.hostname` so code keeps returning the hostname without the port under Express.js v5.
+author: salman-a (Salman A)
+license: MIT
+workflow: workflow.yaml
+repository: "https://github.com/expressjs/codemod/tree/HEAD/codemods/req-host-to-hostname"
+category: migration
+
+targets:
+  languages:
+    - javascript
+    - typescript
+
+keywords:
+  - transformation
+  - migration
+  - express
+  - req.host
+  - req.hostname
+  - host header
+
+registry:
+  access: public
+  visibility: public

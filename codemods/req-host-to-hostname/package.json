@@ -1,0 +1,22 @@
+{
+  "name": "@expressjs/req-host-to-hostname",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Migrates usage of `req.host` to `req.hostname` so code keeps returning the hostname without the port under Express.js v5.",
+  "type": "module",
+  "scripts": {
+    "test": "npx codemod jssg test -l typescript ./src/workflow.ts ./"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/codemod.git",
+    "directory": "codemods/req-host-to-hostname",
+    "bugs": "https://github.com/expressjs/codemod/issues"
+  },
+  "author": "salman-a (Salman A)",
+  "license": "MIT",
+  "homepage": "https://github.com/expressjs/codemod/blob/main/codemods/req-host-to-hostname/README.md",
+  "devDependencies": {
+    "@codemod.com/jssg-types": "^1.5.0"
+  }
+}
